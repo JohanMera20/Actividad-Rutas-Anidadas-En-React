@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+.navbar {
+  background-color: black;
+  padding: 20px;
+
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+header, footer {
+  background-color: lightgray;
+  padding: 20px;
+}
+
+div {
+  padding: 20px;
+}
